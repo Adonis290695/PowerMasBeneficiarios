@@ -1,0 +1,6 @@
+@GestionBeneficiarios.Api_HostAddress = http://localhost:5276
+
+GET {{GestionBeneficiarios.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

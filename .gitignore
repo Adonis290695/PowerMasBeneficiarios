@@ -1,0 +1,46 @@
+
+# ==========================================
+# FRONTEND - React / Vite / Node
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/coverage/
+frontend/.vite/
+
+# ==========================================
+# BACKEND - .NET
+# ==========================================
+backend/**/bin/
+backend/**/obj/
+backend/**/publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Configuracion local y secretos
+**/appsettings.Development.json
+**/secrets.json
+
+# ==========================================
+# VARIABLES DE ENTORNO
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# SISTEMA
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# LOGS Y TEMPORALES
+# ==========================================
+*.log
+*.tmp
